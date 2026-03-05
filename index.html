@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Doomscrolling</title>
+</head>
+<body>
+  <div id="feed"></div>
+
+  <template id="video-card-template">
+    <div class="video-card">
+      <div class="video-card__player">
+        <video class="video-player" playsinline muted loop></video>
+      </div>
+      <div class="click-layer"></div>
+    </div>
+  </template>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
